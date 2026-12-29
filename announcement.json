@@ -1,0 +1,10 @@
+[
+  {
+    "id": "test-001",
+    "badge": "Thử nghiệm",
+    "date": "29/12/2026",
+    "title": "Kiểm tra thông báo SchoolTime",
+    "message": "Nếu bạn thấy hộp thoại này nghĩa là app đã kết nối GitHub thành công!\n\nThử bấm Mở liên kết hoặc tick Không hiện lại thông báo này để kiểm tra.",
+    "actionUrl": "https://portal.tnut.edu.vn"
+  }
+]
