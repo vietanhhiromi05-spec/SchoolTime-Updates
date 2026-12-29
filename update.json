@@ -1,7 +1,7 @@
 {
-  "latestVersionCode": 1,
+  "latestVersionCode": 2,
   "latestVersionName": "1.0.1",
-  "changelog": "• ",
+  "changelog": "• Sửa lỗi chứng chỉ SSL trên điện thoại \n• Cải thiện độ ổn định khi đăng nhập cổng TNUT",
   "downloadUrl": "https://github.com/vietanhhiromi05-spec/SchoolTime-Updates/releases/download/v1.0.1/SchoolTime-v1.0.1.apk",
   "forceUpdate": false
 }
