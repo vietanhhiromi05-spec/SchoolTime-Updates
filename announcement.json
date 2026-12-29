@@ -1,10 +1,10 @@
 [
   {
-    "id": "test-001",
+    "id": "test-002",
     "badge": "Thử Nghiệm",
     "date": "29/12/2026",
     "title": "Kiểm tra thông báo SchoolTime",
-    "message": "Cảm ơn bạn đã dùng thử app, hiện tại chỉ là bản đầu nên có nhiều lỗi mong các bạn thông cảm!\n\nApp lỗi bấm vào liên kết trên vào portal xem lịch nhé!",
+    "message": "Cảm ơn bạn đã dùng thử ứng dụng của mình, hiện tại chỉ là bản đầu nên có nhiều lỗi mong các bạn thông cảm!\n\nApp lỗi bấm vào liên kết trên vào portal xem lịch nhé!",
     "actionUrl": "https://portal.tnut.edu.vn"
   }
 ]
